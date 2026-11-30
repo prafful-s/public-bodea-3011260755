@@ -1,15 +1,14 @@
 {
   "mappings": [
-    "/content/we-healthcare/language-masters/en:/",
-    "/content/we-healthcare/language-masters/en/:/en/",
-    "/content/we-healthcare/configuration:/.helix/config.json",
-    "/content/we-healthcare/metadata:/metadata.json",
-    "/content/we-healthcare/redirects:/redirects.json",
-    "/content/we-healthcare/graphql:/graphql.json",
-    "/content/we-healthcare/placeholders:/placeholders.json"
+    "/content/aasthag/cyient-marketo-demo/language-masters/en:/",
+    "/content/aasthag/cyient-marketo-demo/language-masters/en/:/en/",
+    "/content/aasthag/cyient-marketo-demo/configuration:/.helix/config.json",
+    "/content/aasthag/cyient-marketo-demo/metadata:/metadata.json",
+    "/content/aasthag/cyient-marketo-demo/redirects:/redirects.json",
+    "/content/aasthag/cyient-marketo-demo/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/we-healthcare/",
-    "/content/dam/we-healthcare/"
+    "/content/aasthag/cyient-marketo-demo/",
+    "/content/dam/aasthag/cyient-marketo-demo/"
   ]
 }
